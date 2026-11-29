@@ -1,9 +1,9 @@
 {
-  "title": "Apollo 17 VIP Site Anaglyph",
-  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=2014&h=2048&fit=clip",
+  "title": "Barnard 68: Dark Molecular Cloud",
+  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
   "images": {
-    "448": "e7933d1e6ffa1955ab76.jpg",
-    "400": "ac6acfa6ed061cc0145d.jpg",
-    "480": "a4ffd15316a31226feec.jpg"
+    "448": "d653ef33cc3e6aee8dd8.jpg",
+    "400": "93d9ceed154b3fb1f9dd.jpg",
+    "480": "039dc33bae5f02b35028.jpg"
   }
 }
