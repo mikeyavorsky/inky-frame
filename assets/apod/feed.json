@@ -1,9 +1,9 @@
 {
-  "title": "The Dragon's Egg",
-  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&h=2048&fit=clip",
+  "title": "Northern Mercury from BepiColombo",
+  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
   "images": {
-    "448": "5b3b9f429250e0afe609.jpg",
-    "400": "799de4b32c906f3b4930.jpg",
-    "480": "4254658f4e4615dc5d0f.jpg"
+    "448": "f2e9d0173de3e7aff04d.jpg",
+    "400": "aed9ff492a0364177211.jpg",
+    "480": "cf1375a479ee00a35413.jpg"
   }
 }
