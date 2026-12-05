@@ -1,9 +1,9 @@
 {
-  "title": "Northern Mercury from BepiColombo",
-  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
+  "title": "MESSENGER's First Day",
+  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
   "images": {
-    "448": "f2e9d0173de3e7aff04d.jpg",
-    "400": "aed9ff492a0364177211.jpg",
-    "480": "cf1375a479ee00a35413.jpg"
+    "448": "720d0de6cc5851091ef4.jpg",
+    "400": "63ab019ff8835298fb2e.jpg",
+    "480": "5b3c7386f161e4c5691c.jpg"
   }
 }
