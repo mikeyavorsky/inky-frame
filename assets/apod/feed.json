@@ -1,9 +1,9 @@
 {
-  "title": "Carina Nebula Complex from Roman Space Telescope",
-  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip",
+  "title": "Toward the Galactic Center with Roman",
+  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=2048&h=2048&fit=clip",
   "images": {
-    "448": "fc6edce6bfb4954a1072.jpg",
-    "400": "fc00eb835e4cfb81cb12.jpg",
-    "480": "bd9418f611ed8f67082e.jpg"
+    "448": "81bdc17a680d77ad9e59.jpg",
+    "400": "c1b2c8dac6d047eac5b0.jpg",
+    "480": "70bd7e4344f0f61b4b48.jpg"
   }
 }
