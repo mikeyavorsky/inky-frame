@@ -1,9 +1,9 @@
 {
-  "title": "Phaethon's Brood",
-  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
+  "title": "Geminid Meteors over MAGIC Telescopes",
+  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
   "images": {
-    "448": "e382a493d9e46a68a604.jpg",
-    "400": "475441da746b703e3626.jpg",
-    "480": "2b040eb7eed37bfeceec.jpg"
+    "448": "43541ce36bbcd8a4cc1f.jpg",
+    "400": "75bd6ed2ba074d83d6ef.jpg",
+    "480": "93301b563b8479c6e955.jpg"
   }
 }
