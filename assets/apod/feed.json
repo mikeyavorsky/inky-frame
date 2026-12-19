@@ -1,9 +1,9 @@
 {
-  "title": "Candidate GRB Lens Pair",
-  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
+  "title": "Pinhole Panorama Solargraph",
+  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
   "images": {
-    "448": "d46dbabd6e79cba16da8.jpg",
-    "400": "227b5e3fe26b8abec8df.jpg",
-    "480": "cd9bd15d0eaf3b9e6656.jpg"
+    "448": "5bc78f7bc41a5404e7a4.jpg",
+    "400": "8c82c02979cd0fea3abc.jpg",
+    "480": "c118cbbdc2b8a6a5848d.jpg"
   }
 }
