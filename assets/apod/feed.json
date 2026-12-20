@@ -1,9 +1,9 @@
 {
-  "title": "Pinhole Panorama Solargraph",
-  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
+  "title": "Solstice: A Year of California Sunsets",
+  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
   "images": {
-    "448": "5bc78f7bc41a5404e7a4.jpg",
-    "400": "8c82c02979cd0fea3abc.jpg",
-    "480": "c118cbbdc2b8a6a5848d.jpg"
+    "448": "aa7c80361ee415c5c7a6.jpg",
+    "400": "90f2e8a0d18dba207e36.jpg",
+    "480": "4b9e79590d7305d9b198.jpg"
   }
 }
