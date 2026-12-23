@@ -1,9 +1,9 @@
 {
-  "title": "NGC 1365: The Great Barred Spiral Galaxy",
-  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
+  "title": "The Missing Corpse in SNR G156.2+5.7",
+  "source": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
   "images": {
-    "448": "b99557ff97c7902b473e.jpg",
-    "400": "95bf4be97c2e0b0abf72.jpg",
-    "480": "77970622f4da1ccf0377.jpg"
+    "448": "e8a1b7e444fdf62c51f1.jpg",
+    "400": "ed2d6d23781959bd1923.jpg",
+    "480": "44db845f03db55542c40.jpg"
   }
 }
